@@ -21,11 +21,12 @@
 
 * El segundo es el algoritmo para randomizar las casillas dentro de los nodos de las lista, este funciona añadiendo todas las casillas que se necesitan agregar a una lista simple y luego haciéndole un shuffle a la misma lista, así quedan las casillas colocadas de manera random, para así luego irlas colocando dentro de cada estructura de archivos. Se hacen 2 funciones diferentes, una para el tablero principal y una para asignar las casillas de evento a la lista circular doblemente enlazada.
 
-* Un algoritmo que interconecta a las diferentes ventanas de las juegos mediante una instansiasion y y toma del controller de la clase del juego y así inicializarlos mediante un objeto de su misma clase a partir de dicho objeto, luego mediante la implemanetacion de hilos se espera el resultado del jueo para poder utilizarlo en la interfaz principal.
+* Un algoritmo que interconecta a las diferentes ventanas de las juegos mediante una instansiasion y y toma del controller de la clase del juego y así inicializarlos mediante un objeto de su misma clase a partir de dicho objeto, luego mediante la implemanetacion de hilos se espera el resultado del juego para poder utilizarlo en la interfaz principal.
 
 # Problemas encontrados en forma de bugs
 
-* 
+* No se pudo crear el juego Pollito por falta de Tiempo.
+* No se pu crear el juego SpaceRace por falta de Tiempo.
 
 # Lecciones aprendidas
 
