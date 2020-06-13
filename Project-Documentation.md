@@ -2,6 +2,8 @@
 
 * Se nos pide crear una aplicación que simule un juego de mesa de tipo familiar, llamado Datos party, en el se deberá crear un tipo de tablero que contenga diferentes tipos de casillas y que la meta principal sea recolectar la mayor cantidad de estrellas. En el tablero habrán 3 tipos de casillas: las verdes (dan monedas para así poder comprar estrellas), las rojas (te quitan monedas) y las amarillas (casillas de eventos; los eventos van desde robar y regalar monedas, hasta ganar de 1 a 5 estrellas, o perder una, ademas de un evento de duelo y teletransportación).
 
+# Diagrama de clases
+
 # Descripción de las estructuras de datos desarrolladas
 
 * Creamos una Lista simple, que es un conjunto de nodos colocados en una solo dirección, por lo tanto solo cuenta con head, y funciona como pila o sea, primero que entra, ultimo que sale. Se uso para varias funciones, ya que funcionan como arrays y ademas de eso, se implemento una en el tablero principal como camino de un solo sentido.
