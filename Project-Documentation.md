@@ -36,4 +36,4 @@
 
 * Se recomienda estar en constante comunicación para así estar al día con los avances de los demás integrantes, y ver como va avanzando el proyecto.
 
-* 
+* ![Diagrama de flujo](https://drive.google.com/drive/u/0/my-drive)
